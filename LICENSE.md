@@ -1,4 +1,4 @@
-# 
+# smart Adobe Audition for PC | Adobe Audition for Windows Extension | macro-recording + fade-in-out is the best Adobe Audition for PC | Adobe Audition for Windows extension,
 
 
 
